@@ -11,7 +11,6 @@ describe('options.failOnMissing', () => {
     expect.assertions(3);
     return processFile('opts-fail-on-missing.code.js', translations, options)
       .catch((err) => {
-        console.log(err,"asdfde")
         expect(err).toBeInstanceOf(Error);
         expect(err).toBeInstanceOf(MissingLocalizationError);
         expect(err.message).toBe('Missing localization: missing-key');

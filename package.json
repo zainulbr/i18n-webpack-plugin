@@ -62,7 +62,7 @@
     ]
   },
   "engines": {
-    "node": "12.18.1"
+    "node": "12"
   },
   "homepage": "https://webpack.js.org",
   "repository": {
@@ -71,6 +71,13 @@
   },
   "bugs": {
     "url": "https://github.com/webpack-contrib/i18n-webpack-plugin/issues"
+  },
+  "pre-commit": "lint-staged",
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "git add"
+    ]
   }
 }
  
