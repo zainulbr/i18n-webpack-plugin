@@ -36,7 +36,7 @@ before_install:
 before_script:
   - |-
     if [ "$WEBPACK_VERSION" ]; then
-      yarn i --no-save webpack@$WEBPACK_VERSION
+      yarn --no-save webpack@$WEBPACK_VERSION
     fi
 script:
   - 'yarn travis:$JOB_PART'
