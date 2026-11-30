@@ -1,6 +1,6 @@
 {
   "name": "@valimail/i18n-webpack-plugin",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "author": "Matt Schneider",
   "description": "Rewrite original embed localization into your bundle with support webpack 5",
   "main": "dist/cjs.js",
@@ -68,7 +68,7 @@
     ]
   },
   "engines": {
-    "node": "22.x"
+    "node": ">=22"
   },
   "homepage": "https://webpack.js.org",
   "repository": {
